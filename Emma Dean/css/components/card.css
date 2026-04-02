@@ -1,0 +1,39 @@
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  margin: 20px 0;
+  overflow: hidden; 
+}
+
+.card img {
+  width: 150px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 4px;
+  flex-shrink: 0; 
+}
+
+.card-infos {
+  flex-grow: 1;    
+  padding: 0 30px; 
+}
+
+.card h3 {
+  flex-grow: 1;
+  padding-left: 20px;
+  margin: 0;
+  font-size: 18px; 
+}
+
+
+.card p {
+  font-size: 14px;  
+  margin: 0 20px;   
+  color: #666;    
+  flex-grow: 1;
+}
